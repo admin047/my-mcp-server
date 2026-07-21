@@ -25,4 +25,22 @@ my-mcp-server = 自定义 MCP Server 项目名（Model Context Protocol，模型
 
 
 ## 项目架构
+             AI Client
+        (Claude/Cursor)
+
+                |
+                |
+           MCP Protocol
+
+                |
+
+        FastMCP Server
+
+                |
+
+        Linux Server
+
+        |       |       |
+      CPU    Disk    Docker
+
 
